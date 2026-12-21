@@ -1,0 +1,42 @@
+{
+  "name": "jichangproxy-cc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场代理（jichangproxy.cc）— 中文机场代理使用手册与订阅管理中心",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "data:import": "python3 scripts/ingest/parse_sources.py",
+    "data:validate": "node scripts/validate/validate_data.mjs",
+    "research:cycles": "node scripts/research/analyze_cycles.mjs",
+    "content:generate": "node scripts/content/generate_brand_pages.mjs && node scripts/content/generate_client_pages.mjs",
+    "content:check": "node scripts/content/check_content.mjs",
+    "audit:duplicates": "node scripts/audit/audit_duplicates.mjs",
+    "audit:intents": "node scripts/audit/audit_intents.mjs",
+    "audit:seo": "node scripts/seo/postbuild_seo.mjs --check-only",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/unit/calculations.test.mjs",
+    "build": "npm run data:validate && npm run research:cycles && vitepress build docs && node scripts/seo/postbuild_seo.mjs && npm run search:index",
+    "build:preview": "INDEXABLE=false npm run build",
+    "build:release": "INDEXABLE=true npm run build && npm run audit:release",
+    "search:index": "node scripts/search/build_pagefind.mjs",
+    "preview": "vitepress preview docs --port 4173",
+    "test:e2e": "node tests/e2e/verify_site.mjs",
+    "audit:release": "node scripts/audit/audit_release.mjs",
+    "indexnow": "node scripts/seo/indexnow.mjs --dry-run",
+    "maintain:weekly": "node scripts/maintain/weekly_check.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "pagefind": "^1.3.0",
+    "typescript": "^5.7.3",
+    "vue-tsc": "^2.2.0",
+    "playwright-core": "^1.50.1"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "verifiedAt": "2026-12-21",
+  "results": [
+    {
+      "check": "viewport:desktop-1440",
+      "overflow": false,
+      "h1": "订阅没到期，流量怎么没了？"
+    },
+    {
+      "check": "viewport:laptop-1024",
+      "overflow": false,
+      "h1": "订阅没到期，流量怎么没了？"
+    },
+    {
+      "check": "viewport:tablet-768",
+      "overflow": false,
+      "h1": "订阅没到期，流量怎么没了？"
+    },
+    {
+      "check": "viewport:mobile-390",
+      "overflow": false,
+      "h1": "订阅没到期，流量怎么没了？"
+    },
+    {
+      "check": "viewport:mobile-360",
+      "overflow": false,
+      "h1": "订阅没到期，流量怎么没了？"
+    },
+    {
+      "check": "pagefind-search",
+      "query": "流量重置",
+      "hits": 20
+    },
+    {
+      "check": "guangsuyun-affiliate",
+      "href": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+      "rel": "nofollow sponsored noopener"
+    },
+    {
+      "check": "calendar-unknown-rule",
+      "hasUnknown": true
+    },
+    {
+      "check": "diagnosis-tree",
+      "categoryFound": true
+    },
+    {
+      "check": "http-404",
+      "status": 404,
+      "robots": "noindex,nofollow"
+    }
+  ],
+  "errorCount": 0,
+  "errors": []
+}

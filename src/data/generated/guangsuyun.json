@@ -1,0 +1,160 @@
+{
+  "brandId": "guangsuyun",
+  "brandName": "光速云",
+  "sourceFile": "主推光速云品牌信息.txt",
+  "lineCount": 76,
+  "foundedYear": 2020,
+  "foundedStatus": "vendor_reported",
+  "couponCode": "AMM",
+  "couponConditions": "新人优惠券，具体折扣、适用套餐与有效期以实际结算核验为准（轻量版与致敬斯诺克147永久套餐注明不打折）",
+  "paymentMethods": [
+    "支付宝",
+    "微信",
+    "USDT"
+  ],
+  "originalAffiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+  "nodeCoverageRaw": "香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2、英国、法国、德国、土耳其、泰国、巴西等",
+  "protocolsVendor": [
+    "VLESS"
+  ],
+  "routesVendor": [
+    "IEPL专线",
+    "企业级内网专线",
+    "部分套餐IPLC"
+  ],
+  "clientsVendor": [
+    "自研客户端",
+    "Clash（第三方订阅）",
+    "Shadowrocket（第三方订阅）"
+  ],
+  "specialPlans": [
+    {
+      "planId": "gsy-special-snooker147",
+      "name": "致敬斯诺克147永久套餐",
+      "billingRaw": "一次性付费",
+      "billingPeriod": "one_time",
+      "billingAmount": 147,
+      "currency": "CNY",
+      "quotaAmount": 247,
+      "quotaUnit": "GB",
+      "quotaPeriodRaw": "247GB永久版（一次性）",
+      "quotaPeriodNormalized": "one_time_total",
+      "quotaResetMode": "none_one_time",
+      "isOneTime": true,
+      "isUnlimitedDuration": true,
+      "discountPolicy": "不打折",
+      "deviceLimit": "不限设备（品牌资料）",
+      "lineNote": "原生稳定节点、单节点最高2.5Gbps（品牌资料标称）",
+      "sourceFile": "主推光速云品牌信息.txt",
+      "sourceLines": "14-22",
+      "status": "user_supplied"
+    },
+    {
+      "planId": "gsy-special-lite",
+      "name": "轻量版",
+      "billingRaw": "年付",
+      "billingPeriod": "annual",
+      "billingAmount": 99,
+      "currency": "CNY",
+      "monthlyEquivalentNote": "99 ÷ 12 = 8.25 元/月（仅折算，需一次性年付99元）",
+      "quotaAmount": 69,
+      "quotaUnit": "GB",
+      "quotaPeriodRaw": "每月",
+      "quotaPeriodNormalized": "monthly",
+      "quotaResetMode": "periodic_unknown_anchor",
+      "isOneTime": false,
+      "isUnlimitedDuration": false,
+      "discountPolicy": "不打折",
+      "deviceLimit": "不限设备（品牌资料）",
+      "lineNote": "原生稳定节点（品牌资料）",
+      "sourceFile": "主推光速云品牌信息.txt",
+      "sourceLines": "24-32",
+      "status": "user_supplied"
+    },
+    {
+      "planId": "gsy-special-speed",
+      "name": "极速版",
+      "billingRaw": "月付",
+      "billingPeriod": "monthly",
+      "billingAmount": 25,
+      "currency": "CNY",
+      "quotaAmount": 168,
+      "quotaUnit": "GB",
+      "quotaPeriodRaw": "每月",
+      "quotaPeriodNormalized": "monthly",
+      "quotaResetMode": "periodic_unknown_anchor",
+      "isOneTime": false,
+      "isUnlimitedDuration": false,
+      "trafficMultiplier": "全节点 ×1（品牌资料）",
+      "discountPolicy": "半年9折 / 年付8折 / 两年75折 / 三年7折（适用性以结算页核实为准）",
+      "deviceLimit": "不限设备（品牌资料）",
+      "lineNote": "全球IPLC、单节点最高2.5Gbps（品牌资料标称）；7×24运维",
+      "sourceFile": "主推光速云品牌信息.txt",
+      "sourceLines": "34-43",
+      "status": "user_supplied"
+    },
+    {
+      "planId": "gsy-special-custom",
+      "name": "定制版",
+      "billingRaw": "月付",
+      "billingPeriod": "monthly",
+      "billingAmount": 680,
+      "currency": "CNY",
+      "quotaAmount": 500,
+      "quotaUnit": "GB",
+      "quotaPeriodRaw": "每月",
+      "quotaPeriodNormalized": "monthly",
+      "quotaResetMode": "periodic_unknown_anchor",
+      "isOneTime": false,
+      "isUnlimitedDuration": false,
+      "discountPolicy": "半年9折 / 年付8折 / 两年75折 / 三年7折（需一对一确认）",
+      "deviceLimit": "不限客户端数量，多端同时在线无门槛（品牌资料）",
+      "lineNote": "按需独立部署、全IPLC专线接入、独享原生IP/独立带宽（需线下确认需求）",
+      "sourceFile": "主推光速云品牌信息.txt",
+      "sourceLines": "45-55",
+      "status": "user_supplied"
+    }
+  ],
+  "historicalTextSpeedtest": {
+    "observedDate": "2026-10-19",
+    "timeSlot": "非晚高峰（原文标注）",
+    "status": "historical",
+    "verificationNote": "仅用户提供文字记录，无原始截图与完整测试环境，不得冒充本站独立实测或长期稳定性证明。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 529
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 114
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 387
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 135
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 18
+      }
+    ]
+  },
+  "tags": [
+    "2020年运营",
+    "IEPL专线",
+    "VLESS",
+    "年付低价",
+    "AI工具",
+    "流媒体",
+    "自研客户端"
+  ]
+}

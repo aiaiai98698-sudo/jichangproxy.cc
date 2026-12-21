@@ -1,0 +1,55 @@
+{
+  "project": "jichangproxy.cc",
+  "brand": "机场代理（JICHANG PROXY）",
+  "domainSource": "项目总控固定参数 + docs/.vitepress/config.ts SITE_URL",
+  "specVersion": "V6.0",
+  "inheritedFrom": "reports/Preventive_SEO_Audit_Report.md (V2.0)",
+  "stage": "awaiting-approval",
+  "updatedAt": "2026-12-21T14:06:00+08:00",
+  "localPreviewVerified": true,
+  "isolatedProductionCandidateReady": true,
+  "onlineVerified": false,
+  "platformVerified": false,
+  "submitted": false,
+  "indexedConfirmed": false,
+  "fourGates": {
+    "A_contentIntegrity": {
+      "status": "PASS",
+      "note": "126 篇 HTML 零正文退化、禁用 JS 完整可读；人工终审待执行"
+    },
+    "B_technicalSeoGeoAeo": {
+      "status": "PASS",
+      "note": "126/126 页 Head/Canonical/Robots/JSON-LD/FAQ(858/858)/Sitemap(125) 通过，headingSkips=0"
+    },
+    "C_internalLinksAndUx": {
+      "status": "PASS",
+      "note": "零死链/孤立页、最大深度 2、10 视口零溢出、Pagefind 125 页/64746 词"
+    },
+    "D_deployAndPlatformReadiness": {
+      "status": "PARTIAL",
+      "note": ".htaccess 与 _headers 已就绪；线上 HTTPS、站长验证与 Algolia 待部署与凭证"
+    }
+  },
+  "fixedIssuesFromV2": [
+    "JCP-AUD-001",
+    "JCP-AUD-002",
+    "JCP-AUD-005",
+    "JCP-AUD-006",
+    "JCP-AUD-008"
+  ],
+  "openWarnings": [
+    "JCP-AUD-003",
+    "JCP-AUD-004",
+    "JCP-AUD-007",
+    "JCP-AUD-009",
+    "JCP-AUD-010"
+  ],
+  "v2HealthScoreProvisional": 93.1,
+  "v2CoveragePct": 79.8,
+  "nextSteps": [
+    "完成真人编辑终审签核（needs_review → approved）",
+    "选择托管平台（Cloudflare Pages 或 Apache）并授权正式部署",
+    "部署后核验线上 HTTPS、robots.txt、sitemap.xml、404 与 X-Robots-Tag",
+    "在 GSC / Bing / 百度 / 神马完成真实所有权验证与 Sitemap 提交"
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#F7F9F8"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFFFF" stroke="#DFE6E2" stroke-width="2"/>
+  <rect x="110" y="130" width="64" height="64" rx="16" fill="#125742"/>
+  <path d="M126 144h22a6 6 0 0 1 6 6v30h-22a6 6 0 0 1-6-6v-30Z" fill="#FFFFFF"/>
+  <path d="M139 144h7v15l-3.5-2.8-3.5 2.8v-15Z" fill="#F47A24"/>
+  <text x="196" y="170" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#19221F">机场代理</text>
+  <text x="198" y="196" font-family="ui-monospace, Menlo, monospace" font-size="16" letter-spacing="2" fill="#56645D">JICHANGPROXY.CC</text>
+  <text x="110" y="310" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="58" font-weight="800" fill="#19221F">订阅没到期，流量怎么没了？</text>
+  <text x="110" y="380" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" fill="#56645D">从第一次使用，到每一次续订 · 中文机场代理使用手册与订阅管理中心</text>
+  <rect x="110" y="446" width="210" height="56" rx="12" fill="#125742"/>
+  <text x="150" y="483" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">开始排查故障</text>
+  <rect x="344" y="446" width="210" height="56" rx="12" fill="#E7F3EB" stroke="#125742" stroke-width="2"/>
+  <text x="394" y="483" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#064B38">打开订阅日历</text>
+  <rect x="920" y="210" width="160" height="190" rx="16" fill="#064B38"/>
+  <rect x="932" y="232" width="136" height="152" rx="10" fill="#FFFFFF"/>
+  <rect x="932" y="232" width="136" height="34" rx="10" fill="#125742"/>
+  <path d="M1030 232h18v44l-9-7-9 7v-44Z" fill="#F47A24"/>
+  <text x="974" y="346" font-family="ui-monospace, Menlo, monospace" font-size="60" font-weight="800" fill="#19221F">30</text>
+</svg>

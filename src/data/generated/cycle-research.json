@@ -1,0 +1,167 @@
+{
+  "generatedAt": "2026-12-21",
+  "sampleScope": "SRC-02 推广机场品牌清单 V2.2 原始含价格符号（¥/￥）表格记录",
+  "totalBrands": 34,
+  "totalRawRows": 231,
+  "currentGroupRows": 155,
+  "historicalGroupRows": 76,
+  "malformedRows": 6,
+  "byBillingRaw": {
+    "月付": 93,
+    "年付": 41,
+    "一次性付费": 36,
+    "季付": 19,
+    "1年": 2,
+    "半年付": 16,
+    "两年付": 12,
+    "三年付": 12
+  },
+  "crossMatrix": {
+    "月付": {
+      "每月": 91,
+      "30天": 2
+    },
+    "年付": {
+      "每月": 38,
+      "原文未注明重置周期": 1,
+      "365天": 2
+    },
+    "一次性付费": {
+      "一次性（原文：不过期）": 1,
+      "一次性": 29,
+      "一次性（套餐内流量总额）": 6
+    },
+    "季付": {
+      "90天": 2,
+      "每月": 17
+    },
+    "1年": {
+      "1年": 2
+    },
+    "半年付": {
+      "每月": 16
+    },
+    "两年付": {
+      "每月": 12
+    },
+    "三年付": {
+      "每月": 12
+    }
+  },
+  "annualStrictSummary": {
+    "total": 41,
+    "monthlyQuota": 38,
+    "labeled365d": 2,
+    "unspecified": 1,
+    "note": "原始计费方式严格等于“年付”的记录共 41 条；另有 2 条写作“1年”（小明 Cloud），单独归类，不得混入 41 条统计。"
+  },
+  "oneYearSeparate": [
+    {
+      "planId": "xiaoming-cloud-plan-04",
+      "brandName": "小明 Cloud",
+      "name": "365天-600G",
+      "priceRaw": "¥20",
+      "quotaRaw": "600GB",
+      "quotaPeriodRaw": "1年",
+      "sourceLine": 2434
+    },
+    {
+      "planId": "xiaoming-cloud-plan-05",
+      "brandName": "小明 Cloud",
+      "name": "365天-2000G",
+      "priceRaw": "¥40",
+      "quotaRaw": "2000GB",
+      "quotaPeriodRaw": "1年",
+      "sourceLine": 2435
+    }
+  ],
+  "oneTimeSummary": {
+    "total": 36,
+    "brandsCovered": 15
+  },
+  "flaggedAnomalies": {
+    "roxiAnnual365dVsMonthly": [
+      {
+        "planId": "roxi-plan-03",
+        "name": "VIP 年付",
+        "quotaRaw": "300GB/月",
+        "quotaPeriodRaw": "365天",
+        "sourceLine": 2199,
+        "reason": "流量字段(300GB/月)与周期字段(365天)存在口径冲突（按月vs365天），不可自动推断"
+      },
+      {
+        "planId": "roxi-plan-06",
+        "name": "SVIP 年付",
+        "quotaRaw": "800GB/月",
+        "quotaPeriodRaw": "365天",
+        "sourceLine": 2213,
+        "reason": "流量字段(800GB/月)与周期字段(365天)存在口径冲突（按月vs365天），不可自动推断"
+      }
+    ],
+    "kuailiAnnualUnspecified": [
+      {
+        "planId": "kuaili-plan-06",
+        "name": "年付30GB档",
+        "quotaRaw": "30GB",
+        "quotaPeriodRaw": "原文未注明重置周期",
+        "sourceLine": 1897,
+        "reason": "年付套餐未注明流量重置周期(原文未注明重置周期)，不得推断为每月重置"
+      }
+    ],
+    "malformedMissingQuota": [
+      {
+        "planId": "lingdongcloud-plan-05",
+        "brandName": "灵动云",
+        "name": "灵动云·至尊私人定制",
+        "rawRow": "| 灵动云·至尊私人定制 | 月付 | ¥620  | 每月 |",
+        "sourceLine": 4642,
+        "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核"
+      },
+      {
+        "planId": "wavenet-plan-09",
+        "brandName": "浪网",
+        "name": "浪网 入门",
+        "rawRow": "| 浪网 入门 | 季付 | ¥85.5 | 每月 |",
+        "sourceLine": 4807,
+        "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核"
+      },
+      {
+        "planId": "wavenet-plan-13",
+        "brandName": "浪网",
+        "name": "浪网 入门",
+        "rawRow": "| 浪网 入门 | 半年付 | ¥162  | 每月 |",
+        "sourceLine": 4811,
+        "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核"
+      },
+      {
+        "planId": "wavenet-plan-18",
+        "brandName": "浪网",
+        "name": "浪网 入门",
+        "rawRow": "| 浪网 入门 | 年付 | ¥306  | 每月 |",
+        "sourceLine": 4816,
+        "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核"
+      },
+      {
+        "planId": "wavenet-plan-22",
+        "brandName": "浪网",
+        "name": "浪网 入门",
+        "rawRow": "| 浪网 入门 | 两年付 | ¥576 | 每月 |",
+        "sourceLine": 4820,
+        "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核"
+      },
+      {
+        "planId": "wavenet-plan-26",
+        "brandName": "浪网",
+        "name": "浪网 入门",
+        "rawRow": "| 浪网 入门 | 三年付 | ¥810 | 每月 |",
+        "sourceLine": 4824,
+        "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核"
+      }
+    ]
+  },
+  "limitations": [
+    "本统计仅反映授权原始资料包的记录分布，不代表当前机场市场整体占比。",
+    "资料整理日期不是实时价格核验或实际测速日期。",
+    "未注明重置周期或存在字段冲突的记录已保留并标注，不作静默补齐。"
+  ]
+}

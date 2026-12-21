@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-12-21T14:06:00+08:00",
+  "policy": "不因字数机械扩写，不静默补齐未知/冲突字段；全部内容改动须经人工编辑签核。",
+  "items": [
+    {
+      "issueId": "JCP-AUD-003",
+      "priority": "P1/B",
+      "category": "template_overlap_enrichment",
+      "target": "其余非主推品牌档案与次高频客户端档案（当前 ≥ 0.45 共 302 对）",
+      "recommendedAction": "按批次补充品牌独有套餐规则、版本差异与报错排查分支，避免换词洗稿",
+      "ownerStage": "content-iteration",
+      "blockingLaunch": false
+    },
+    {
+      "issueId": "JCP-AUD-004",
+      "priority": "P1/A",
+      "category": "data_verification",
+      "target": "11 条原始套餐冲突/残缺行 + 可信云截图推断日期 + 28 条推广链接（lastVerifiedAt=null）",
+      "recommendedAction": "人工核对服务商面板与原图记录，补齐核验日期；未确认者保持冲突/未知标记",
+      "ownerStage": "human-fact-check",
+      "blockingLaunch": false
+    },
+    {
+      "issueId": "JCP-AUD-010",
+      "priority": "P3/C",
+      "category": "concise_client_profiles",
+      "target": "/clients/v2rayn/, /clients/flclash/, /clients/stash/, /clients/openclash/, /clients/shadowrocket/（484–560 Han）",
+      "recommendedAction": "按实际用户高频提问增补内核版本差异与 YAML/TUN 报错排查示例",
+      "ownerStage": "content-iteration",
+      "blockingLaunch": false
+    },
+    {
+      "issueId": "HUMAN-REVIEW-QUEUE",
+      "priority": "P1/A",
+      "category": "editorial_approval",
+      "target": "123 篇 reviewStatus=needs_review + 1 篇 review_required（/research/performance/）",
+      "recommendedAction": "由真人编辑复核后写入 reviewedBy 与 reviewedAt，再变更至 approved",
+      "ownerStage": "awaiting-approval",
+      "blockingLaunch": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+:root {
+  --jcp-forest: #125742;
+  --jcp-forest-dark: #064B38;
+  --jcp-forest-soft: #E7F3EB;
+  --jcp-ink: #19221F;
+  --jcp-paper: #FFFFFF;
+  --jcp-surface: #F7F9F8;
+  --jcp-border: #DFE6E2;
+  --jcp-border-strong: #C6D3CC;
+  --jcp-orange: #F47A24;
+  --jcp-orange-dark: #C85A0D;
+  --jcp-orange-soft: #FFF2E8;
+  --jcp-muted: #56645D;
+
+  /* 状态色（严格与语义文字搭配，不只靠颜色表达） */
+  --jcp-ok-bg: #E7F3EB;
+  --jcp-ok-text: #064B38;
+  --jcp-warn-bg: #FEF5E6;
+  --jcp-warn-text: #8A5300;
+  --jcp-err-bg: #FDECEC;
+  --jcp-err-text: #922323;
+  --jcp-info-bg: #EEF2F6;
+  --jcp-info-text: #334155;
+
+  /* 图表观测面板色（融合森林绿识别） */
+  --jcp-chart-bg: #10201B;
+  --jcp-chart-panel: #162B24;
+  --jcp-chart-panel-2: #1D372E;
+  --jcp-chart-line: #314E43;
+  --jcp-chart-text: #F0F6F3;
+  --jcp-chart-muted: #B0C4BC;
+
+  /* 布局尺寸 */
+  --jcp-header-h: 72px;
+  --jcp-sidebar-w: 260px;
+  --jcp-toc-w: 220px;
+  --jcp-max-w: 1440px;
+
+  /* 字体与圆角 */
+  --jcp-font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", system-ui, sans-serif;
+  --jcp-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace;
+  --jcp-radius-sm: 6px;
+  --jcp-radius-md: 10px;
+  --jcp-radius-lg: 16px;
+  --jcp-shadow-sm: 0 2px 8px rgba(18, 87, 66, 0.06);
+  --jcp-shadow-md: 0 10px 30px rgba(18, 87, 66, 0.09);
+}
+
+/* 覆盖 VitePress 默认变量，避免蓝紫模板感 */
+:root {
+  --vp-c-brand-1: var(--jcp-forest);
+  --vp-c-brand-2: var(--jcp-forest-dark);
+  --vp-c-brand-3: var(--jcp-forest);
+  --vp-c-brand-soft: var(--jcp-forest-soft);
+  --vp-c-bg: var(--jcp-paper);
+  --vp-c-bg-soft: var(--jcp-surface);
+  --vp-c-text-1: var(--jcp-ink);
+  --vp-c-text-2: var(--jcp-muted);
+  --vp-c-divider: var(--jcp-border);
+  --vp-font-family-base: var(--jcp-font-sans);
+  --vp-font-family-mono: var(--jcp-font-mono);
+}

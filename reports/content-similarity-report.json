@@ -1,0 +1,196 @@
+{
+  "generatedAt": "2026-12-21",
+  "inSitePagesScanned": 126,
+  "threshold4GramJaccard": 0.45,
+  "highSimilarityPairCount": 302,
+  "topPairs": [
+    {
+      "a": "clients/clash-mi/index.md",
+      "b": "clients/hiddify/index.md",
+      "similarity4gram": 0.681,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/clash-mi/index.md",
+      "b": "clients/karing/index.md",
+      "similarity4gram": 0.672,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/sing-box-ios/index.md",
+      "b": "clients/sing-box-macos/index.md",
+      "similarity4gram": 0.666,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "brands/huanqiuti/index.md",
+      "b": "brands/shandianshu/index.md",
+      "similarity4gram": 0.662,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "clients/hiddify/index.md",
+      "b": "clients/karing/index.md",
+      "similarity4gram": 0.661,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/clash-mi/index.md",
+      "b": "clients/clash-nyanpasu/index.md",
+      "similarity4gram": 0.657,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/streisand/index.md",
+      "b": "clients/surge-ios/index.md",
+      "similarity4gram": 0.657,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/clash-meta-for-android/index.md",
+      "b": "clients/nekobox-android/index.md",
+      "similarity4gram": 0.655,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "brands/huanqiuti/index.md",
+      "b": "brands/yunjiexian/index.md",
+      "similarity4gram": 0.652,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "brands/shandianshu/index.md",
+      "b": "brands/yunjiexian/index.md",
+      "similarity4gram": 0.652,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "clients/clash-meta-for-android/index.md",
+      "b": "clients/v2rayng/index.md",
+      "similarity4gram": 0.651,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "brands/dalaoyun/index.md",
+      "b": "brands/shandianshu/index.md",
+      "similarity4gram": 0.649,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "clients/clash-meta-for-android/index.md",
+      "b": "clients/sing-box-android/index.md",
+      "similarity4gram": 0.645,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/quantumult-x/index.md",
+      "b": "clients/surge-ios/index.md",
+      "similarity4gram": 0.644,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/clash-nyanpasu/index.md",
+      "b": "clients/clash-party/index.md",
+      "similarity4gram": 0.64,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "brands/shandianshu/index.md",
+      "b": "brands/shenxing/index.md",
+      "similarity4gram": 0.638,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "clients/nekobox-android/index.md",
+      "b": "clients/sing-box-android/index.md",
+      "similarity4gram": 0.636,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/quantumult-x/index.md",
+      "b": "clients/streisand/index.md",
+      "similarity4gram": 0.634,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/clash-mi/index.md",
+      "b": "clients/clash-party/index.md",
+      "similarity4gram": 0.629,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "brands/dalaoyun/index.md",
+      "b": "brands/huanqiuti/index.md",
+      "similarity4gram": 0.628,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "clients/clash-nyanpasu/index.md",
+      "b": "clients/hiddify/index.md",
+      "similarity4gram": 0.628,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/sing-box-android/index.md",
+      "b": "clients/sing-box-macos/index.md",
+      "similarity4gram": 0.628,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/oneclick/index.md",
+      "b": "clients/quantumult-x/index.md",
+      "similarity4gram": 0.626,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/homeproxy/index.md",
+      "b": "clients/passwall2/index.md",
+      "similarity4gram": 0.625,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "clients/nekobox-android/index.md",
+      "b": "clients/v2rayng/index.md",
+      "similarity4gram": 0.624,
+      "kind": "client_profile_template_overlap"
+    },
+    {
+      "a": "brands/huanqiuti/index.md",
+      "b": "brands/shenxing/index.md",
+      "similarity4gram": 0.623,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "brands/huanqiuti/index.md",
+      "b": "brands/liulianyun/index.md",
+      "similarity4gram": 0.621,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "brands/liulianyun/index.md",
+      "b": "brands/shandianshu/index.md",
+      "similarity4gram": 0.621,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "brands/liulianyun/index.md",
+      "b": "brands/yunjiexian/index.md",
+      "similarity4gram": 0.621,
+      "kind": "brand_profile_template_overlap"
+    },
+    {
+      "a": "clients/sing-box-android/index.md",
+      "b": "clients/sing-box-desktop/index.md",
+      "similarity4gram": 0.621,
+      "kind": "client_profile_template_overlap"
+    }
+  ],
+  "crossSiteFullTextCheck": {
+    "status": "NOT_RUN",
+    "reason": "未提供其他关联网站（clashtiziy.homes 等）的已授权正文语料，不得虚报跨站查重通过。"
+  },
+  "semanticModelCheck": {
+    "status": "NOT_RUN",
+    "reason": "本次未调用外部语义向量模型，仅执行本地确定性中文 4-gram Jaccard 相似度审计。"
+  }
+}

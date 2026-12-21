@@ -1,0 +1,178 @@
+{
+  "aiToolCount": 45,
+  "freeResourceCount": 48,
+  "shortDramaToolCount": 40,
+  "aiToShortDramaOverlaps": [
+    {
+      "canonicalEntityId": "ai-chatgpt",
+      "primaryName": "ChatGPT",
+      "primarySource": "AI-001",
+      "mappedFrom": "SD-001",
+      "mappedName": "ChatGPT",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-claude",
+      "primaryName": "Claude",
+      "primarySource": "AI-002",
+      "mappedFrom": "SD-002",
+      "mappedName": "Claude",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-gemini",
+      "primaryName": "Gemini",
+      "primarySource": "AI-003",
+      "mappedFrom": "SD-003",
+      "mappedName": "Gemini",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-deepseek",
+      "primaryName": "DeepSeek",
+      "primarySource": "AI-005",
+      "mappedFrom": "SD-004",
+      "mappedName": "DeepSeek",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-kimi",
+      "primaryName": "Kimi",
+      "primarySource": "AI-006",
+      "mappedFrom": "SD-005",
+      "mappedName": "Kimi",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-doubao",
+      "primaryName": "豆包",
+      "primarySource": "AI-008",
+      "mappedFrom": "SD-006",
+      "mappedName": "豆包",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-midjourney",
+      "primaryName": "Midjourney",
+      "primarySource": "AI-022",
+      "mappedFrom": "SD-007",
+      "mappedName": "Midjourney",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-chatgpt-image",
+      "primaryName": "ChatGPT Image",
+      "primarySource": "AI-023",
+      "mappedFrom": "SD-008",
+      "mappedName": "ChatGPT Image",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-adobe-firefly",
+      "primaryName": "Adobe Firefly",
+      "primarySource": "AI-024",
+      "mappedFrom": "SD-009",
+      "mappedName": "Adobe Firefly",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-canva-ai",
+      "primaryName": "Canva AI",
+      "primarySource": "AI-025",
+      "mappedFrom": "SD-010",
+      "mappedName": "Canva",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-flux",
+      "primaryName": "FLUX",
+      "primarySource": "AI-026",
+      "mappedFrom": "SD-011",
+      "mappedName": "FLUX",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-runway",
+      "primaryName": "Runway",
+      "primarySource": "AI-028",
+      "mappedFrom": "SD-019",
+      "mappedName": "Runway",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-elevenlabs",
+      "primaryName": "ElevenLabs",
+      "primarySource": "AI-033",
+      "mappedFrom": "SD-028",
+      "mappedName": "ElevenLabs",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-suno",
+      "primaryName": "Suno",
+      "primarySource": "AI-034",
+      "mappedFrom": "SD-030",
+      "mappedName": "Suno",
+      "relation": "short_drama_role"
+    },
+    {
+      "canonicalEntityId": "ai-udio",
+      "primaryName": "Udio",
+      "primarySource": "AI-035",
+      "mappedFrom": "SD-031",
+      "mappedName": "Udio",
+      "relation": "short_drama_role"
+    }
+  ],
+  "aiToFreeResourceOverlaps": [
+    {
+      "canonicalEntityId": "ai-chatgpt",
+      "primaryName": "ChatGPT",
+      "primarySource": "AI-001",
+      "mappedFrom": "FR-043",
+      "mappedName": "ChatGPT Free",
+      "relation": "free_entry_ref"
+    },
+    {
+      "canonicalEntityId": "ai-claude",
+      "primaryName": "Claude",
+      "primarySource": "AI-002",
+      "mappedFrom": "FR-044",
+      "mappedName": "Claude Free",
+      "relation": "free_entry_ref"
+    },
+    {
+      "canonicalEntityId": "ai-gemini",
+      "primaryName": "Gemini",
+      "primarySource": "AI-003",
+      "mappedFrom": "FR-045",
+      "mappedName": "Gemini",
+      "relation": "free_entry_ref"
+    },
+    {
+      "canonicalEntityId": "ai-perplexity",
+      "primaryName": "Perplexity",
+      "primarySource": "AI-018",
+      "mappedFrom": "FR-046",
+      "mappedName": "Perplexity",
+      "relation": "free_entry_ref"
+    },
+    {
+      "canonicalEntityId": "ai-ollama",
+      "primaryName": "Ollama",
+      "primarySource": "AI-040",
+      "mappedFrom": "FR-047",
+      "mappedName": "Ollama",
+      "relation": "free_entry_ref"
+    },
+    {
+      "canonicalEntityId": "ai-lm-studio",
+      "primaryName": "LM Studio",
+      "primarySource": "AI-041",
+      "mappedFrom": "FR-048",
+      "mappedName": "LM Studio",
+      "relation": "free_entry_ref"
+    }
+  ],
+  "dedupRule": "产品、模型、工作室、API与软件版本分别建模；即梦≠Seedance、Flow≠Veo、剪映≠CapCut权益。仅同一产品复用主实体ID。"
+}

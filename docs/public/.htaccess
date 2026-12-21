@@ -1,0 +1,51 @@
+# Apache 静态部署配置示例 — jichangproxy.cc
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
+# 正确提供 Pagefind 索引与 WebAssembly 类型
+AddType application/wasm .wasm
+AddType application/javascript .js .mjs
+AddType application/json .json
+AddType image/svg+xml .svg
+
+# 规范错误页（真实 HTTP 404 状态码，禁止 SPA 回退到首页）
+ErrorDocument 404 /404.html
+
+# 安全响应头（禁止在此处添加 X-Robots-Tag: noindex）
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^(sitemap\.xml|rss\.xml)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^robots\.txt$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|mjs|woff2?|wasm)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(png|jpe?g|webp|svg|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# 目录规范尾斜杠与基础静态路由保护（避免 SPA 全路径重写）
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # 直接存在的真实文件或目录直接返回
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # 无尾斜杠但存在同名目录/index.html 时做 301 规范化跳转
+  RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+  RewriteRule ^(.+?)/?$ /$1/ [R=301,L]
+</IfModule>

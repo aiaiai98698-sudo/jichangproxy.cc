@@ -1,0 +1,124 @@
+{
+  "project": "jichangproxy.cc",
+  "brand": "机场代理（JICHANG PROXY）",
+  "auditStandard": "高级预防性 SEO / GEO / AEO 全站审计 V2.0（修复后复测）",
+  "auditedAt": "2026-12-21T14:04:00+08:00",
+  "mode": "retest-after-authorized-fixes",
+  "environment": {
+    "framework": "VitePress 1.6.4 (SSG, cleanUrls: true)",
+    "nodeVersion": "v24.11.1",
+    "pagefindVersion": "1.6.0",
+    "indexableConfig": "process.env.INDEXABLE !== \"false\" (default true)",
+    "deploymentState": "local-dist-candidate (not deployed to live domain)",
+    "gitRepo": false
+  },
+  "coverage": {
+    "totalHtmlFilesScanned": 126,
+    "totalMdFilesScanned": 126,
+    "sitemapUrls": 125,
+    "pagefindPages": 125,
+    "pagefindWords": 64746,
+    "maxClickDepth": 2
+  },
+  "healthScore": {
+    "previousWeightedScoreProvisional": 83,
+    "overallWeightedScoreProvisional": 93.1,
+    "overallCoveragePct": 79.8,
+    "statusTotals": {
+      "PASS": 29,
+      "FAIL": 0,
+      "WARN": 5,
+      "BLOCKED": 4,
+      "NOT_RUN": 5,
+      "N/A": 0
+    },
+    "dimensions": [
+      {
+        "id": "D1",
+        "name": "抓取、索引与规范化",
+        "weight": 25,
+        "checksCount": 9,
+        "applicableCount": 9,
+        "evaluatedCount": 8,
+        "coveragePct": 88.9,
+        "score": 100,
+        "untestedCount": 1
+      },
+      {
+        "id": "D2",
+        "name": "内容原创性与商业合规",
+        "weight": 20,
+        "checksCount": 7,
+        "applicableCount": 7,
+        "evaluatedCount": 5,
+        "coveragePct": 71.4,
+        "score": 90,
+        "untestedCount": 2
+      },
+      {
+        "id": "D3",
+        "name": "GEO/AEO 与内容完整性",
+        "weight": 20,
+        "checksCount": 7,
+        "applicableCount": 7,
+        "evaluatedCount": 6,
+        "coveragePct": 85.7,
+        "score": 91.7,
+        "untestedCount": 1
+      },
+      {
+        "id": "D4",
+        "name": "事实证据与可信度（E-E-A-T）",
+        "weight": 15,
+        "checksCount": 7,
+        "applicableCount": 7,
+        "evaluatedCount": 5,
+        "coveragePct": 71.4,
+        "score": 90,
+        "untestedCount": 2
+      },
+      {
+        "id": "D5",
+        "name": "Head、Schema、SERP 与分享",
+        "weight": 10,
+        "checksCount": 6,
+        "applicableCount": 6,
+        "evaluatedCount": 5,
+        "coveragePct": 83.3,
+        "score": 90,
+        "untestedCount": 1
+      },
+      {
+        "id": "D6",
+        "name": "移动体验、性能、搜索与部署",
+        "weight": 10,
+        "checksCount": 7,
+        "applicableCount": 7,
+        "evaluatedCount": 5,
+        "coveragePct": 71.4,
+        "score": 90,
+        "untestedCount": 2
+      }
+    ]
+  },
+  "fixedIssues": [
+    "JCP-AUD-001",
+    "JCP-AUD-002",
+    "JCP-AUD-005",
+    "JCP-AUD-006",
+    "JCP-AUD-008"
+  ],
+  "remainingOpenWarnings": [
+    "JCP-AUD-003",
+    "JCP-AUD-004",
+    "JCP-AUD-007",
+    "JCP-AUD-009",
+    "JCP-AUD-010"
+  ],
+  "blockers": [
+    "生产环境未上线：无法获取 E4 真实 Google/Bing/CDN/WAF/HTTPS 响应日志",
+    "Algolia 线上凭证与 SITE_VERIFY_* / INDEXNOW_KEY 环境变量未提供",
+    "跨站查重缺少兄弟站点授权语料（NOT_RUN）",
+    "人工编辑终审签核（123 篇 needs_review，1 篇 review_required）尚未执行"
+  ]
+}

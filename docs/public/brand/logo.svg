@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" fill="none">
+  <rect x="4" y="6" width="52" height="52" rx="12" fill="#125742"/>
+  <path d="M17 17h18a5 5 0 0 1 5 5v25H22a5 5 0 0 1-5-5V17Z" fill="#FFFFFF"/>
+  <path d="M22 17v30" stroke="#125742" stroke-width="2"/>
+  <path d="M28.5 17h6.5v13l-3.25-2.6L28.5 30V17Z" fill="#F47A24"/>
+  <path d="M26 35.5h9M26 40h6" stroke="#064B38" stroke-width="2" stroke-linecap="round"/>
+  <text x="68" y="34" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="24" font-weight="700" fill="#19221F">机场代理</text>
+  <text x="69" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#56645D">JICHANG PROXY</text>
+</svg>

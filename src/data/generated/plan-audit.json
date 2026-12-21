@@ -1,0 +1,122 @@
+{
+  "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+  "generatedAt": "2026-12-21",
+  "brandCount": 34,
+  "commercialRecommendedCount": 15,
+  "historicalBrandCount": 4,
+  "rawPriceRowCount": 231,
+  "keywordCandidateCount": 816,
+  "qaCount": 204,
+  "billingCycleBreakdown": {
+    "月付": 93,
+    "年付": 41,
+    "一次性付费": 36,
+    "季付": 19,
+    "1年": 2,
+    "半年付": 16,
+    "两年付": 12,
+    "三年付": 12
+  },
+  "annualStrictCount": 41,
+  "annualQuotaPeriodBreakdown": {
+    "每月": 38,
+    "原文未注明重置周期": 1,
+    "365天": 2
+  },
+  "oneYearSeparateCount": 2,
+  "malformedRowCount": 6,
+  "conflictRowCount": 11,
+  "conflicts": [
+    {
+      "planId": "kuaili-plan-06",
+      "brandName": "快狸",
+      "line": 1897,
+      "reason": "年付套餐未注明流量重置周期(原文未注明重置周期)，不得推断为每月重置",
+      "rawRow": "| 年付30GB档 | 年付 | ¥120 | 30GB | 原文未注明重置周期 |"
+    },
+    {
+      "planId": "roxi-plan-03",
+      "brandName": "Roxi",
+      "line": 2199,
+      "reason": "流量字段(300GB/月)与周期字段(365天)存在口径冲突（按月vs365天），不可自动推断",
+      "rawRow": "| VIP 年付 | 年付 | ¥180 | 300GB/月 | 365天 |"
+    },
+    {
+      "planId": "roxi-plan-06",
+      "brandName": "Roxi",
+      "line": 2213,
+      "reason": "流量字段(800GB/月)与周期字段(365天)存在口径冲突（按月vs365天），不可自动推断",
+      "rawRow": "| SVIP 年付 | 年付 | ¥360 | 800GB/月 | 365天 |"
+    },
+    {
+      "planId": "xiaoming-cloud-plan-04",
+      "brandName": "小明 Cloud",
+      "line": 2434,
+      "reason": "原始计费方式写作“1年”，单独归类核对，不自动混入41条“年付”记录",
+      "rawRow": "| 365天-600G | 1年 | ¥20 | 600GB | 1年 |"
+    },
+    {
+      "planId": "xiaoming-cloud-plan-05",
+      "brandName": "小明 Cloud",
+      "line": 2435,
+      "reason": "原始计费方式写作“1年”，单独归类核对，不自动混入41条“年付”记录",
+      "rawRow": "| 365天-2000G | 1年 | ¥40 | 2000GB | 1年 |"
+    },
+    {
+      "planId": "lingdongcloud-plan-05",
+      "brandName": "灵动云",
+      "line": 4642,
+      "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核",
+      "rawRow": "| 灵动云·至尊私人定制 | 月付 | ¥620  | 每月 |"
+    },
+    {
+      "planId": "wavenet-plan-09",
+      "brandName": "浪网",
+      "line": 4807,
+      "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核",
+      "rawRow": "| 浪网 入门 | 季付 | ¥85.5 | 每月 |"
+    },
+    {
+      "planId": "wavenet-plan-13",
+      "brandName": "浪网",
+      "line": 4811,
+      "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核",
+      "rawRow": "| 浪网 入门 | 半年付 | ¥162  | 每月 |"
+    },
+    {
+      "planId": "wavenet-plan-18",
+      "brandName": "浪网",
+      "line": 4816,
+      "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核",
+      "rawRow": "| 浪网 入门 | 年付 | ¥306  | 每月 |"
+    },
+    {
+      "planId": "wavenet-plan-22",
+      "brandName": "浪网",
+      "line": 4820,
+      "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核",
+      "rawRow": "| 浪网 入门 | 两年付 | ¥576 | 每月 |"
+    },
+    {
+      "planId": "wavenet-plan-26",
+      "brandName": "浪网",
+      "line": 4824,
+      "reason": "原始表格仅4列，缺失流量额度字段，已保留原行待人工复核",
+      "rawRow": "| 浪网 入门 | 三年付 | ¥810 | 每月 |"
+    }
+  ],
+  "referenceCheck": {
+    "expectedBrands": 34,
+    "actualBrands": 34,
+    "expectedCommercial": 15,
+    "actualCommercial": 15,
+    "expectedRawPriceRows": 231,
+    "actualRawPriceRows": 231,
+    "expectedAnnualStrict": 41,
+    "actualAnnualStrict": 41,
+    "expectedKeywords": 816,
+    "actualKeywords": 816,
+    "expectedQAs": 204,
+    "actualQAs": 204
+  }
+}
